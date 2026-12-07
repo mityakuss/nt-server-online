@@ -7,9 +7,9 @@
 A XenForo 2.3 widget with the player count of your game servers: Counter-Strike, Minecraft, SA-MP, MTA, FiveM and any project with a JSON API.
 
 [![XenForo](https://img.shields.io/badge/XenForo-2.3%2B-2577b1?style=flat-square)](https://xenforo.com)
-[![Release](https://img.shields.io/github/v/release/mityakuss-pixel/nt-server-online?style=flat-square&label=Release&color=2577b1)](https://github.com/mityakuss-pixel/nt-server-online/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/mityakuss-pixel/nt-server-online/total?style=flat-square&label=Downloads&color=2577b1)](https://github.com/mityakuss-pixel/nt-server-online/releases)
-[![License](https://img.shields.io/github/license/mityakuss-pixel/nt-server-online?style=flat-square&label=License&color=2577b1)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/mityakuss/nt-server-online?style=flat-square&label=Release&color=2577b1)](https://github.com/mityakuss/nt-server-online/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mityakuss/nt-server-online/total?style=flat-square&label=Downloads&color=2577b1)](https://github.com/mityakuss/nt-server-online/releases)
+[![License](https://img.shields.io/github/license/mityakuss/nt-server-online?style=flat-square&label=License&color=2577b1)](LICENSE)
 
 [Русский](README.md) · **English**
 
@@ -59,7 +59,7 @@ RAGE Multiplayer has no open query protocol, so such servers are connected throu
 
 ## Installation
 
-1. Download `NT-ServerOnline-1.0.1.zip` from the [releases page](https://github.com/mityakuss-pixel/nt-server-online/releases/latest).
+1. Download `NT-ServerOnline-1.0.1.zip` from the [releases page](https://github.com/mityakuss/nt-server-online/releases/latest).
 2. In the admin control panel open **Add-ons → Install/upgrade from archive** and choose the archive.
 
 A Russian translation is available as `language-Russian-(RU)-NT-ServerOnline.zip`. Unpack it and import the file via **Appearance → Languages → Import language** over your Russian language.
